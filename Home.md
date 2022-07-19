@@ -16,6 +16,11 @@ El Mock creado en esta herramienta es:
 
 ![image](https://user-images.githubusercontent.com/35436861/179846004-9a31d0ff-5c25-4391-923a-5221b793bda6.png)
 
+### Análisis del Mock:
+
+Se construye un banner superior en el que se espera indexar el logotipo de la universidad, justo a su lado derecho se quiere colocar el titulo del tablero de control como introducción a su objetivo, debajo de este en el mismo banner se ingresa la fecha inicial y final que esperamos contenga la data, y de esta manera lograr informar los rangos en los cuales se estan realizando las consultas.
+Se colocan solo dos filtros ya que estos cumplen con la necesidad del requerimiento, filtrando por clientes y por proveedores, y se hace uso de tres graficas para expresar la relación de la fecha con respecto a la cantidad de ítems por movimiento y el porcentaje dentro de esa fecha tanto para clientes como para proovedores y sus datos.
+
 ## Tabla de consulta
 
 Se realiza la siguiente creación de una tabla movimientos para posteriormente ser poblada por la tabla hecho movimientos y sus dimensiones
